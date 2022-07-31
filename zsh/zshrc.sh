@@ -32,6 +32,7 @@
     alias k='kubectl'
     alias kx='kubectx'
     alias kn='kubens'
+    alias xdg-open='wsl-open'
 
     # Alias definitions.
     # You may want to put all your additions into a separate file like
