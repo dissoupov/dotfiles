@@ -73,7 +73,7 @@
 
 # Update zsh => Ctrl-z + r
 	function update_zsh() {
-		BUFFER="source ~/.zshrc"
+		BUFFER="reload"
 		zle end-of-line
 	}
 	zle -N update_zsh
